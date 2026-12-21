@@ -1,0 +1,3 @@
+Culture Générale — version initiale de test
+Déposer les neuf fichiers de ce ZIP à la racine d'un dépôt GitHub public Culture-Generale. Settings > Pages > Deploy from a branch > main > / (root) > Save. Ouvrir https://john95300.github.io/Culture-Generale/ dans Safari puis Partager > Sur l'écran d'accueil.
+Banque provisoire : 390 questions, dont 300 exercices de mathématiques et 10 questions dans chacune des neuf autres matières. Dix jours sans répétition garantis par la taille de la banque initiale, puis répétition possible. La cible de 3000 questions n'est pas atteinte. Pas de difficulté adaptative dans cette version. Les données restent locales, sans chiffrement spécifique. Exporter une sauvegarde JSON régulièrement. Le fonctionnement sur iPhone reste à tester.
