@@ -1,3 +1,68 @@
-Culture Générale — version initiale de test
-Déposer les neuf fichiers de ce ZIP à la racine d'un dépôt GitHub public Culture-Generale. Settings > Pages > Deploy from a branch > main > / (root) > Save. Ouvrir https://john95300.github.io/Culture-Generale/ dans Safari puis Partager > Sur l'écran d'accueil.
-Banque provisoire : 390 questions, dont 300 exercices de mathématiques et 10 questions dans chacune des neuf autres matières. Dix jours sans répétition garantis par la taille de la banque initiale, puis répétition possible. La cible de 3000 questions n'est pas atteinte. Pas de difficulté adaptative dans cette version. Les données restent locales, sans chiffrement spécifique. Exporter une sauvegarde JSON régulièrement. Le fonctionnement sur iPhone reste à tester.
+CULTURE GÉNÉRALE V1.1 — Banque complète
+=====================================
+3 000 QCM : 10 matières × 3 niveaux × 100 questions.
+Les 390 questions de la version initiale sont conservées avec leurs identifiants.
+Les 2 610 questions ajoutées sont intégrées dans questions.json.
+L'accueil, les icônes, le défi quotidien, l'ajout de questions personnelles,
+les révisions intelligentes, les statistiques, la sauvegarde et le partage
+sont conservés. Le filtre de difficulté est ajouté dans l'onglet Réviser.
+
+MISE À JOUR SUR GITHUB PAGES
+--------------------------
+1. Avant la mise à jour, ouvrir l'application existante et utiliser
+   « Sauvegarde JSON ». Conserver ce fichier sur l'ordinateur ou dans iCloud.
+2. Décompresser ce ZIP sur l'ordinateur.
+3. Ouvrir le dépôt GitHub existant Culture-Generale et vérifier qu'il correspond
+   à la version initiale de test. Si d'autres changements ont été apportés
+   depuis cette version, comparer les fichiers avant de les remplacer.
+4. Dans ce dépôt, choisir Add file > Upload files. Déposer à la racine de la
+   branche de publication les fichiers extraits, et non le ZIP ou un dossier.
+   Les quatre fichiers indispensables à remplacer pour cette mise à jour sont
+   index.html, app.js, questions.json et sw.js. Les autres ressources du ZIP
+   sont fournies pour une installation complète : accueil.webp, les deux
+   icônes PNG, manifest.webmanifest et ce guide.
+5. Effectuer un seul commit, avec le message :
+   Culture Générale V1.1 - Banque complète de 3 000 questions
+   Si le dépôt exige une branche de travail ou une pull request, suivre
+   cette procédure et fusionner la mise à jour après vérification.
+6. Si GitHub Pages existe déjà, conserver sa configuration. Le guide de
+   la version de test prévoyait Settings > Pages > Deploy from a branch >
+   main > / (root). Attendre que le déploiement soit terminé.
+7. Ouvrir l'adresse habituelle (celle figurant dans le guide de test était
+   https://john95300.github.io/Culture-Generale/).
+   Actualiser la page. Si « Mise à jour disponible » apparaît, utiliser
+   le bouton Actualiser après avoir enregistré tout formulaire en cours.
+8. Sur iPhone, ouvrir l'application existante et laisser la connexion active
+   lors du premier chargement. Vérifier « 3 000 questions disponibles » et
+   « Version 1.1 » sur l'accueil. Ne pas supprimer l'application ni effacer
+   les données Safari : elles contiennent votre progression. En cas de
+   besoin, restaurer uniquement votre propre sauvegarde JSON.
+
+TESTS À EFFECTUER APRÈS PUBLICATION
+----------------------------------
+- Accueil : 3 000 questions de base ; les questions personnelles sont
+  comptées séparément.
+- Défi du jour : dix questions (une par matière) sur une installation neuve.
+- Réviser > Entraînement libre > Matière > Difficulté : 100 questions pour
+  chaque combinaison, hors éventuelles questions personnelles.
+- Vérifier une bonne et une mauvaise réponse, les explications, les
+  statistiques, la reprise des données et la restauration de sauvegarde.
+- Une fois la mise à jour chargée en ligne, activer le mode avion puis
+  fermer et rouvrir l'application pour vérifier le fonctionnement hors ligne.
+
+CONTRÔLES RÉALISÉS AVANT LIVRAISON
+---------------------------------
+Vérification du fichier JSON, des 3 000 identifiants, des 30 groupes
+de 100 questions, de la conservation des 390 questions initiales,
+des réponses et de la structure. Tests automatisés des fonctions
+JavaScript avec environnement de navigateur simulé : défi, filtres,
+révisions, statistiques, données locales, sauvegarde et restauration,
+et précache versionné (notamment rejet d'une banque incomplète).
+Les 300 premiers défis d'une installation neuve, sans suppressions
+ou ajouts de questions, ne répètent aucune question de la banque.
+Il reste à vérifier l'affichage, le service worker et l'installation
+sur les navigateurs réels et sur iPhone, après le déploiement.
+Aucune publication GitHub n'a été effectuée dans cette étape.
+Une vérification documentaire exhaustive des QCM est recommandée
+avant commercialisation. Le stockage des données personnelles reste
+local, sans chiffrement spécifique.
